@@ -1,8 +1,8 @@
 command_id: 700.708.221F5C
 test_cases:
 - expected_values:
-    GHH_EOT_V2: 39
-  response: 70804621F5C4F
+    GHH_EOT_V2: 14
+  response: 70804621F5C36
 - expected_values:
     GHH_EOT_V2: 83
   response: 70804621F5C7B
