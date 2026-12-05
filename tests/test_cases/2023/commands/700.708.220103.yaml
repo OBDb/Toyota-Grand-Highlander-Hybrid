@@ -9,6 +9,6 @@ test_cases:
     GHH_ENG_ODO_UNIT: MI
   response: 7080762010302004D24
 - expected_values:
-    GHH_ENG_ODO_RAW: 19935
+    GHH_ENG_ODO_RAW: 19941
     GHH_ENG_ODO_UNIT: MI
-  response: 7080762010302004DDF
+  response: 7080762010302004DE5
