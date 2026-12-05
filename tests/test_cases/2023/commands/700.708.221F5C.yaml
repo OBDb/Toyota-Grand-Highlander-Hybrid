@@ -4,5 +4,5 @@ test_cases:
     GHH_EOT_V2: 14
   response: 70804621F5C36
 - expected_values:
-    GHH_EOT_V2: 83
-  response: 70804621F5C7B
+    GHH_EOT_V2: 88
+  response: 70804621F5C80
