@@ -9,6 +9,14 @@ test_cases:
     7582A100761309FA69C
     7582A219BFF00000000
 - expected_values:
+    GHH_TP_FL: 2.31034
+    GHH_TP_FR: 2.34483
+    GHH_TP_RL: 2.34483
+    GHH_TP_RR: 2.36207
+  response: |-
+    7582A10076130A3A5A5
+    7582A21A6FF00000000
+- expected_values:
     GHH_TP_FL: 2.39655
     GHH_TP_RR: 2.43103
   response: |-
@@ -29,9 +37,10 @@ test_cases:
     7582A10076130AEB0AF
     7582A21B0FF00000000
 - expected_values:
-    GHH_TP_RL: 2.41379
+    GHH_TP_FR: 2.34483
+    GHH_TP_RL: 2.34483
   response: |-
-    7582A10076130FFFFA9
+    7582A10076130FFA5A5
     7582A21FFFF00000000
 - expected_values:
     GHH_TP_FL: null
