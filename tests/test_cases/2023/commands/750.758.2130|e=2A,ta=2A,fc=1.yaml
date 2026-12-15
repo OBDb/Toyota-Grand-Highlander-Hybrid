@@ -24,6 +24,14 @@ test_cases:
     7582A21AAFF00000000
 - expected_values:
     GHH_TP_FL: 2.43103
+    GHH_TP_FR: 2.48276
+    GHH_TP_RL: 2.48276
+    GHH_TP_RR: 2.51724
+  response: |-
+    7582A10076130AAADAD
+    7582A21AFFF00000000
+- expected_values:
+    GHH_TP_FL: 2.43103
     GHH_TP_RL: 2.44828
   response: |-
     7582A10076130AAFFAB
